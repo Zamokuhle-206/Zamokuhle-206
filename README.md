@@ -1,16 +1,32 @@
-## Hi there 👋
+# Zamokuhle S Panhela
 
-<!--
-**Zamokuhle-206/Zamokuhle-206** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Scientist & Data Engineer** | Computer Science Private Tutor
 
-Here are some ideas to get you started:
+I'm **Zamokuhle S Panhela**, a student at the University of KwaZulu-Natal (UKZN) based in Durban, South Africa. I'm studying a **BSc (Stream M)** majoring in **Computer Science and Statistics**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Interests
+- Big Data
+- Analytics
+- Data Science & Data Engineering
+
+## ⚙️ Skills
+- **Languages:** Python · SQL · Java · SAS
+- **Data Engineering:** Apache Airflow · dbt · Apache Spark · Parquet
+- **Databases & Tools:** PostgreSQL · Docker · Git · Cloud
+- **Foundations:** Computer Science · Statistics
+
+## 📚 Tutoring
+I'm a private Computer Science tutor and enjoy turning difficult concepts into simple, practical steps.
+
+## 🤝 Open To
+- Internships
+- Mentorships
+
+## 🏋️ Outside of Code
+Gym and running.
+
+## 📬 Contact
+- 🔗 [LinkedIn](https://www.linkedin.com/in/zamokuhle-s-panhela-51026437b)
+- ✉️ [sanelepanhela@gmail.com](mailto:sanelepanhela@gmail.com)
+- 📱 0686833231
+- 📍 Durban, South Africa
