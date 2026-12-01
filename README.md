@@ -1,32 +1,23 @@
-# Zamokuhle S Panhela
+Zamokuhle S Panhela
 
-**Aspiring Data Scientist & Data Engineer** | Computer Science Private Tutor
+Aspiring Data Scientist & Data Engineer · Computer Science Tutor
 
-I'm **Zamokuhle S Panhela**, a student at the University of KwaZulu-Natal (UKZN) based in Durban, South Africa. I'm studying a **BSc (Stream M)** majoring in **Computer Science and Statistics**.
+I'm a 3rd-year BSc Computer Science & Statistics student at UKZN, based in Durban, South Africa. I'm passionate about turning data into insights and building the pipelines that make it useful.
 
-## 📊 Interests
-- Big Data
-- Analytics
-- Data Science & Data Engineering
+📊 Interests
 
-## ⚙️ Skills
-- **Languages:** Python · SQL · Java · SAS
-- **Data Engineering:** Apache Airflow · dbt · Apache Spark · Parquet
-- **Databases & Tools:** PostgreSQL · Docker · Git · Cloud
-- **Foundations:** Computer Science · Statistics
+Big Data · Analytics · Data Engineering · Machine Learning
 
-## 📚 Tutoring
-I'm a private Computer Science tutor and enjoy turning difficult concepts into simple, practical steps.
+⚙️ Skills
+Languages: Python · SQL · Java · SAS
+Data Engineering: Airflow · dbt · Spark · Parquet
+Tools: PostgreSQL · Docker · Git · Cloud
+🤝 Open To
 
-## 🤝 Open To
-- Internships
-- Mentorships
+Internships · Mentorships · Tutoring
 
-## 🏋️ Outside of Code
-Gym and running.
+Outside of code: Gym & Running 🏋️
 
-## 📬 Contact
-- 🔗 [LinkedIn](https://www.linkedin.com/in/zamokuhle-s-panhela-51026437b)
-- ✉️ [sanelepanhela@gmail.com](mailto:sanelepanhela@gmail.com)
-- 📱 0686833231
-- 📍 Durban, South Africa
+📬 Contact
+
+🔗 LinkedIn · ✉️ Email · 📱 068683323
